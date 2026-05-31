@@ -171,6 +171,13 @@ If your workflow still needs BOOTSEL, something is missing.
 
 ---
 
+## Tooling
+
+This installer pulls personal tooling from **pico-tools** into `~/pico/tools`.
+
+➡️ https://github.com/axfer-io/pico-tools
+
+
 ## Author
 
 **axfer-io**  
