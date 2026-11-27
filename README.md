@@ -188,3 +188,43 @@ Embedded systems · Control · Debugging
 ## License
 
 MIT
+
+---
+
+## Ubuntu 26.04 LTS — Standalone Toolchain
+
+### Installation
+
+```bash
+chmod +x install_pico_Ubuntu_toolchain.sh
+./install_pico_Ubuntu_toolchain.sh
+```
+
+### Toolchain baseline
+
+| Component | Version |
+|---|---|
+| Pico SDK | 2.3.1 |
+| Picotool | 2.3.1 |
+| OpenOCD | sdk-2.3.0 branch |
+| ARM GCC | 14.2.1 |
+| GDB Multiarch | 17.1 |
+| CMake | 4.2.3 |
+| Ninja | 1.13.2 |
+| Clangd | 21.1.8 |
+
+### Features
+
+- Native standalone firmware development.
+- RP2040 and RP2350 development support.
+- SWD programming and debugging.
+- Serial monitoring with Picocom.
+- Neovim and NvChad integration.
+- No VS Code, Arduino or PlatformIO dependencies.
+- Existing repositories and local changes are preserved.
+
+### Validation status
+
+Toolchain components tested successfully on Ubuntu 26.04 LTS.
+
+Full bootstrap installation on a clean system is pending validation.
